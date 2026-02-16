@@ -21,7 +21,6 @@ vendor/firmware/aw882xx_spk_reg.bin
 
 # Audio libraries
 vendor/lib/libacdbloader.so
-vendor/lib64/libacdbloader.so
 
 # Camera
 vendor/lib64/camera/fdconfigpreview.bin
