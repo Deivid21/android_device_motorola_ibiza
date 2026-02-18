@@ -52,5 +52,9 @@ VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
 BOARD_AVB_ROLLBACK_INDEX := 18
 BOARD_AVB_VBMETA_SYSTEM_ROLLBACK_INDEX := 18
 
+# Vintf
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
+    $(DEVICE_PATH)/fcm.xml
+
 # inherit from the proprietary version
 include vendor/motorola/ibiza/BoardConfigVendor.mk
