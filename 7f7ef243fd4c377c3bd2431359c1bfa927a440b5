@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f44fd14_1504dc3f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-04-05T22:39:56Z",
+      "side": 1,
+      "message": "Do not merge, just uploading to keep it somewhere.\n- Camera stack must be fixed (along with perf)\n- Commits need proper authorship\n- Some commits need to be cleaned up as well",
+      "revId": "7f7ef243fd4c377c3bd2431359c1bfa927a440b5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
