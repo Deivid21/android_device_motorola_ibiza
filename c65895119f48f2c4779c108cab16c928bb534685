@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "955a1bc4_88885563",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:26:15Z",
+      "side": 1,
+      "message": "Run sort-blobs-list to sort the file",
+      "revId": "c65895119f48f2c4779c108cab16c928bb534685",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "028b8d96_08025f42",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:26:15Z",
+      "side": 1,
+      "message": "Unused, remove",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 66
+      },
+      "revId": "c65895119f48f2c4779c108cab16c928bb534685",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0469cfb_95c6ed15",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 253,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:26:15Z",
+      "side": 1,
+      "message": "You should only keep what is actually used by your device",
+      "range": {
+        "startLine": 242,
+        "startChar": 0,
+        "endLine": 253,
+        "endChar": 27
+      },
+      "revId": "c65895119f48f2c4779c108cab16c928bb534685",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
