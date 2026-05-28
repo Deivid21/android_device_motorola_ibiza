@@ -1,0 +1,118 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d975dcf9_f25affb3",
+        "filename": "sku/manifest_b.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Unused, remove",
+      "range": {
+        "startLine": 17,
+        "startChar": 0,
+        "endLine": 24,
+        "endChar": 10
+      },
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28e2e97f_1a9e2588",
+        "filename": "sku/manifest_b.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Restore version",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3430c415_92112e5d",
+        "filename": "sku/manifest_b.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Restore version",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b024ad0_56030660",
+        "filename": "sku/manifest_d.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Unused, remove",
+      "range": {
+        "startLine": 12,
+        "startChar": 0,
+        "endLine": 19,
+        "endChar": 10
+      },
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "78993cfa_e70996f6",
+        "filename": "sku/manifest_n.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Update to 1.9 to match sm6375-common vintf",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59174e27_a1a34442",
+        "filename": "sku/manifest_n.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:27:19Z",
+      "side": 1,
+      "message": "Update to 2.7 to match sm6375-common vintf",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
