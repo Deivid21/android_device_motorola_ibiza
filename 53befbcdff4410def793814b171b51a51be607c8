@@ -1,0 +1,78 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b886234_c435145f",
+        "filename": "modules.blocklist",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:04:07Z",
+      "side": 1,
+      "message": "from what I can tell ibiza doesn\u0027t build this module so this shouldn\u0027t be needed",
+      "range": {
+        "startLine": 100,
+        "startChar": 10,
+        "endLine": 100,
+        "endChar": 24
+      },
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22884b3b_86e21d69",
+        "filename": "modules.load",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:04:07Z",
+      "side": 1,
+      "message": "Not needed",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cb98c92_b61df6a1",
+        "filename": "modules.load",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:04:07Z",
+      "side": 1,
+      "message": "duplicated, remove",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8fa7612_f66ee3b9",
+        "filename": "modules.load.recovery",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-05-28T15:04:07Z",
+      "side": 1,
+      "message": "Don\u0027t you also need chipone_tddi_mmi.ko in recovery?",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
