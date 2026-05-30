@@ -98,6 +98,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f6cd1f4_4f4099f9",
+        "filename": "sku/manifest_n.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:21:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "78993cfa_e70996f6",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59174e27_a1a34442",
@@ -111,6 +129,24 @@
       "writtenOn": "2026-05-28T15:27:19Z",
       "side": 1,
       "message": "Update to 2.7 to match sm6375-common vintf",
+      "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2cc203c8_02701049",
+        "filename": "sku/manifest_n.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:21:35Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59174e27_a1a34442",
       "revId": "755a0b843d91e906fe2087a1b7a91c1e0d159510",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
