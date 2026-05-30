@@ -24,6 +24,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6bfad29e_a5a9fa7b",
+        "filename": "modules.blocklist",
+        "patchSetId": 3
+      },
+      "lineNbr": 100,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:11:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b886234_c435145f",
+      "range": {
+        "startLine": 100,
+        "startChar": 10,
+        "endLine": 100,
+        "endChar": 24
+      },
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "22884b3b_86e21d69",
@@ -37,6 +61,24 @@
       "writtenOn": "2026-05-28T15:04:07Z",
       "side": 1,
       "message": "Not needed",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "84c4dcfe_02e5d1b3",
+        "filename": "modules.load",
+        "patchSetId": 3
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:11:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22884b3b_86e21d69",
       "revId": "53befbcdff4410def793814b171b51a51be607c8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
@@ -58,6 +100,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b36ca2c6_136a6603",
+        "filename": "modules.load",
+        "patchSetId": 3
+      },
+      "lineNbr": 47,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:11:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2cb98c92_b61df6a1",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e8fa7612_f66ee3b9",
@@ -71,6 +131,24 @@
       "writtenOn": "2026-05-28T15:04:07Z",
       "side": 1,
       "message": "Don\u0027t you also need chipone_tddi_mmi.ko in recovery?",
+      "revId": "53befbcdff4410def793814b171b51a51be607c8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7cdb59c_105dc61e",
+        "filename": "modules.load.recovery",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-05-30T02:11:23Z",
+      "side": 1,
+      "message": "Done, Will need to update kernel I think (note to my tomorrow me)",
+      "parentUuid": "e8fa7612_f66ee3b9",
       "revId": "53befbcdff4410def793814b171b51a51be607c8",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
