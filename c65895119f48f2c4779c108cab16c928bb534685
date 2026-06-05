@@ -18,6 +18,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e66423a0_85d653ff",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-06-05T21:45:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "955a1bc4_88885563",
+      "revId": "c65895119f48f2c4779c108cab16c928bb534685",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "028b8d96_08025f42",
@@ -31,6 +49,30 @@
       "writtenOn": "2026-05-28T15:26:15Z",
       "side": 1,
       "message": "Unused, remove",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 66
+      },
+      "revId": "c65895119f48f2c4779c108cab16c928bb534685",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37ab7a46_a78427ef",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-06-05T21:45:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "028b8d96_08025f42",
       "range": {
         "startLine": 214,
         "startChar": 0,
