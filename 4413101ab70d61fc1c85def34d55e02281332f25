@@ -24,6 +24,30 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d975285b_360122ef",
+        "filename": "resource-overlay/device/Frameworks/res/values/config.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-06-06T21:19:18Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "3f9bc048_205c7f57",
+      "range": {
+        "startLine": 218,
+        "startChar": 18,
+        "endLine": 218,
+        "endChar": 49
+      },
+      "revId": "4413101ab70d61fc1c85def34d55e02281332f25",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2c550410_fd04735a",
